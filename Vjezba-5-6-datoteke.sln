@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vjezba-5-6-datoteke", "Vjezba-5-6-datoteke\Vjezba-5-6-datoteke.csproj", "{9AEEF8BD-7B32-4C62-983F-77689EEDFEB7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Datoteke2", "Datoteke2\Datoteke2.csproj", "{8070A307-2AC6-4FFB-ACB5-FD57385D8E72}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9AEEF8BD-7B32-4C62-983F-77689EEDFEB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9AEEF8BD-7B32-4C62-983F-77689EEDFEB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9AEEF8BD-7B32-4C62-983F-77689EEDFEB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9AEEF8BD-7B32-4C62-983F-77689EEDFEB7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8070A307-2AC6-4FFB-ACB5-FD57385D8E72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8070A307-2AC6-4FFB-ACB5-FD57385D8E72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8070A307-2AC6-4FFB-ACB5-FD57385D8E72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8070A307-2AC6-4FFB-ACB5-FD57385D8E72}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {04315B6A-D43D-4EAF-A02E-F0D4BAE86179}
+	EndGlobalSection
+EndGlobal
